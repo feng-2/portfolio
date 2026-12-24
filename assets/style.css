@@ -22,6 +22,16 @@ svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.6;stroke-linecap:r
 .home[data-style="trail"]{--ticket:url(trail.svg);color:#fff7e7;font-weight:500;filter:drop-shadow(0 3px 6px #03171d55)}
 .home[data-style="trail"] .back-arrow{color:#ffcb80;stroke-width:2}
 .home .compass{width:22px;height:22px;margin-top:19px;color:#ffcb80;stroke:currentColor;fill:none;shape-rendering:auto}
+.home[data-style="lantern"]{
+  --ticket:url(lantern.svg);color:#fff2d2;font-family:"Songti SC","STSong","SimSun",serif;
+  filter:drop-shadow(0 3px 6px #03091099);
+}
+.home[data-style="lantern"] .back-arrow{color:#f3ca85;stroke-width:1.7}
+.home .lantern{
+  width:22px;height:28px;margin-top:11px;color:#ffda91;fill:none;stroke:currentColor;
+  stroke-width:2.2;shape-rendering:auto;filter:drop-shadow(0 0 4px #ff953a);
+}
+.home:not([data-style="lantern"]) .lantern,
 .home:not([data-style="trail"]) .compass,
 .home:not([data-style="pixel"]) :is(.arrow,.mascot),
 .home[data-style="pixel"] .back-arrow,
@@ -34,6 +44,7 @@ svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.6;stroke-linecap:r
 .home:focus-visible{outline:3px solid #7854d1;outline-offset:3px}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
  .home svg{transition:transform .2s steps(3)}
+ .home:hover .lantern{transform-origin:50% 8%;transform:rotate(-12deg)}
  .home:hover .compass{transform:rotate(45deg)}
  .home:hover .heart{transform:scale(1.16)}
  .home:hover .diamond{transform:rotate(90deg)}
@@ -46,6 +57,7 @@ svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.6;stroke-linecap:r
  .home span{writing-mode:horizontal-tb}
  .home :is(.arrow,.back-arrow){margin:0 6px 0 12px}
  .home :is(.mascot,.heart,.diamond){margin:0 0 0 18px}
+ .home .lantern{margin:0 0 0 13px}
  .home .compass{margin:0 0 0 13px}
  .separate{--offset:calc(48px + env(safe-area-inset-top));background:#f5f6f0}
  .separate iframe{top:var(--offset);height:calc(100% - var(--offset))}

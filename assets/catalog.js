@@ -1,4 +1,4 @@
-// 入口样式可选 race、blush、keyframe、trail、pixel，省略时根据目录名稳定分配。
+// 入口样式可选 race、blush、keyframe、trail、lantern、pixel，省略时根据目录名稳定分配。
 // 可选展示资料，以 projects 下的文件夹名为键。cover 相对于项目目录，背景可选 blue、rose、violet、landscape。
 const catalog = {
   'little-garage': {
@@ -22,5 +22,10 @@ const catalog = {
     returnStyle: 'trail',
     category: '游戏', description: '独自穿越林地，沿河采集物资，在入夜前点燃营火。',
     cover: 'assets/sky0.webp', background: 'landscape', width: '100%'
+  },
+  'seeking-the-light': {
+    returnStyle: 'lantern',
+    category: '游戏', description: '收集宝石补充灯能，用灯闪击退影兽，穿越六章洞窟。',
+    cover: 'assets/chapter1.jpg', background: 'landscape', width: '100%'
   }
 }

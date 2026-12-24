@@ -16,7 +16,7 @@ document.querySelector('#back-top').onclick = () => {
 
 const defaultReturnStyles = ['pixel', 'race', 'blush', 'keyframe']
 function getReturnStyle(key, style) {
-  if (style === 'trail' || defaultReturnStyles.includes(style)) return style
+  if (style === 'trail' || style === 'lantern' || defaultReturnStyles.includes(style)) return style
   let seed = 0
   for (const char of key) seed = (seed * 31 + char.codePointAt(0)) >>> 0
   return defaultReturnStyles[seed % defaultReturnStyles.length]
