@@ -23,13 +23,22 @@ jobs:
         run: |
           node scripts/sync-projects.mjs
           mkdir _site
-          cp index.html _site/
-          find assets projects -regextype posix-extended \
+          cp -R index.html projects _site/
+          find assets -regextype posix-extended \
             \( -name '.*' -o -name node_modules \) -prune -o \
-            -type f \( -regex 'projects/[^/]+/index\.html' -o \
-              -iregex '(projects/[^/]+/)?assets/.+\.(css|js|svg|png|jpe?g|webp|gif|avif|ico|woff2?|ttf|otf|mp4|webm|mp3|ogg|wav)' \) \
+            -type f -iregex 'assets/.+\.(css|js|svg|png|jpe?g|webp|gif|avif|ico|woff2?|ttf|otf|mp4|webm|mp3|ogg|wav)' \
             -exec cp --parents -t _site/ {} +
-      - uses: actions/upload-pages-artifact@v5
+      - name: 打包并核对项目目录
+        run: |
+          # 自行打包，避免 Pages 上传工具过滤项目内的隐藏目录。
+          tar -cf "$RUNNER_TEMP/artifact.tar" -C _site .
+          diff -r projects _site/projects
+      - uses: actions/upload-artifact@v7
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
 
   deploy:
     needs: package
