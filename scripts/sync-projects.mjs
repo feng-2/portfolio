@@ -21,10 +21,8 @@ for (const entry of readdirSync(base, { withFileTypes: true })) {
   const title = page.match(/<title\b[^>]*>([\s\S]*?)<\/title\s*>/i)?.[1].trim().replace(/\s+/g, ' ')
   const label = title || entry.name.replaceAll('&', '&amp;')
   const id = encodeURIComponent(entry.name)
-  const mode = page.match(/<meta\s+name=["']theme["']\s+content=["'](light|switchable)["']\s*\/?\s*>/i)?.[1]
-  const theme = mode ? ' data-theme="' + mode.toLowerCase() + '"' : ''
   const text = label.replaceAll('<','&lt;').replaceAll('>','&gt;')
-  projects.push({ id, link: '      <a href="#' + id + '"' + theme + '>' + text + '</a>' })
+  projects.push({ id, link: '      <a href="#' + id + '">' + text + '</a>' })
 }
 projects.sort((a,b) => (order.get(a.id) ?? Infinity) - (order.get(b.id) ?? Infinity))
 const updated = html.replace(menu, (_, start, end) =>
