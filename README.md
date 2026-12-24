@@ -58,3 +58,9 @@
 - 返回按钮未遮挡重要内容。宽屏下按钮位于左侧居中位置（44 × 168 px），宽度不超过 1100 px 时位于顶部居中位置（168 × 44 px）。项目自带吸顶导航时，可在卡片配置中设置 `separateHeader: true`，为窄屏按钮单独留一行。
 
 需要在其他项目中制作介绍页时，可使用 [AGENTS.md](AGENTS.md) 中的任务提示词和交付规范。
+
+## 发布到 GitHub Pages
+
+推送到 `main` 后，[发布工作流](https://github.com/feng-2/portfolio/actions/workflows/pages.yml) 会同步菜单，将 `index.html`、`assets/` 和 `projects/` 发布到[项目展览馆](https://feng-2.github.io/portfolio/)。菜单同步只影响发布副本，不会回写仓库。无需更新 `gh-pages` 分支。
+
+需要重新发布时，在工作流页面点击 **Run workflow**，选择 `main`。
