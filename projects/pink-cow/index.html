@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme" content="light">
+  <title>粉红牛牛 · Pink Cow</title>
+  <link rel="icon" href="assets/cow.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/showcase.js"></script>
+</head>
+
+<body>
+  <main>
+    <header>
+      <div class="brand"><img src="assets/cow.png" alt="">PINK COW</div>
+      <h1>粉红牛牛<svg viewBox="0 0 60 60" aria-hidden="true">
+          <path d="M7 32Q13 10 17 6M22 40L48 17M31 53L55 48" />
+        </svg></h1>
+      <p>把时间、行情和媒体管理，装进口袋。</p>
+      <small class="notice">这款App是我日常使用的工具集，仅供个人自用，不对外开放。</small>
+    </header>
+    <div class="modules" role="group" aria-label="切换功能模块"></div>
+    <section aria-live="polite">
+      <div class="line">
+        <h2></h2>
+        <span id="counter"></span>
+        <button id="prev" aria-label="上一个模块"><svg viewBox="0 0 24 24">
+            <path d="m14 6-6 6 6 6" />
+          </svg></button>
+        <button id="next" aria-label="下一个模块"><svg viewBox="0 0 24 24">
+            <path d="m10 6 6 6-6 6" />
+          </svg></button>
+      </div>
+      <p id="description"></p>
+      <button id="expand"><svg viewBox="0 0 24 24">
+          <path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" />
+        </svg><span></span></button>
+    </section>
+    <div class="stage">
+      <div class="halo"></div>
+      <div class="orbit"></div>
+      <span class="pearl"></span>
+      <svg class="spark" viewBox="0 0 100 100" aria-hidden="true">
+        <radialGradient id="gold" cx=".32" cy=".24" r=".75">
+          <stop stop-color="#fffde5" />
+          <stop offset=".38" stop-color="#ffdd79" />
+          <stop offset=".85" stop-color="#ffae44" />
+          <stop offset="1" stop-color="#ffce8b" />
+        </radialGradient>
+        <path fill="url(#gold)"
+          d="M43 9Q50 -6 57 9C65 35 66 35 91 43Q106 50 91 57C66 65 65 66 57 91Q50 106 43 91C35 66 34 65 9 57Q-6 50 9 43C34 35 35 34 43 9" />
+      </svg>
+      <button class="phone" aria-label="放大当前界面"><img id="screen" alt=""></button>
+      <img class="mascot" src="assets/cow.png" alt="">
+    </div>
+  </main>
+  <dialog aria-label="查看模块界面">
+    <button id="close" aria-label="关闭预览"><svg viewBox="0 0 24 24">
+        <path d="m6 6 12 12M6 18 18 6" />
+      </svg></button>
+    <img id="large" alt="">
+    <div class="viewer">
+      <button id="back" aria-label="上一张"><svg viewBox="0 0 24 24">
+          <path d="m14 6-6 6 6 6" />
+        </svg></button>
+      <span aria-live="polite"></span>
+      <button id="forward" aria-label="下一张"><svg viewBox="0 0 24 24">
+          <path d="m10 6 6 6-6 6" />
+        </svg></button>
+    </div>
+  </dialog>
+</body>
+
+</html>

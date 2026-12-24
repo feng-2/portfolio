@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wildhaven · 荒野栖地</title>
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.8"/><path d="m17 7-3 7-7 3 3-7zM10 10l4 4"/></symbol>
+<symbol id="photo" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><circle cx="8" cy="9" r="1.5"/><path d="m3 17 5-4 3 3 5-6 6 7"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+<symbol id="dawn" viewBox="0 0 24 24"><path d="M6 15a6 6 0 1 1 12 0M2 15h20M5 19h14M9 22h6M12 2v3M2 7l2 2m16 0 2-2"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M10 2a10 10 0 1 0 12 12A9 9 0 0 1 10 2ZM18 2v6m-3-3h6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+</svg>
+<main>
+<section class="hero">
+<div class="land"><img src="assets/sky0.webp" alt="主题插画，松林与远山环抱湖岸，帐篷前燃着营火"></div>
+<div class="intro">
+<div class="brand"><svg viewBox="0 0 68 34"><path d="M1 31 19 9l5 6L34 2l13 17 5-6 15 18H1Zm11 0 12-16m23 4 9 12M26 14l6-1 3 4 4-4 6 3M20 31l6-7 4 4 8-10 10 13"/></svg>荒野栖地</div>
+<h1>Wildhaven</h1>
+<p>一款为喜欢独自探索的玩家打造的 3D 生存游戏。<br>穿过林地，沿河采集，在入夜前点亮自己的营火。</p>
+<div class="actions"><a class="btn main" href="#guide"><svg><use href="#compass"/></svg>探索玩法</a><button id="gallery" class="btn"><svg><use href="#photo"/></svg>实机图集</button></div>
+</div>
+<div class="sky"><span>主题插画</span><div><button title="晨光" aria-label="晨光" data-sky="1"><svg><use href="#sun"/></svg></button><button title="黄昏" aria-label="黄昏" data-sky="0" aria-pressed="true"><svg><use href="#dawn"/></svg></button><button title="夜色" aria-label="夜色" data-sky="2"><svg><use href="#moon"/></svg></button></div></div>
+<a class="down" href="#guide" aria-label="向下浏览"><svg><use href="#arrow"/></svg></a>
+</section>
+<section id="guide">
+<header><small>FIELD GUIDE</small><h2>荒野生存手册</h2><p>单机探索 · 无战斗 · Web 与 Android</p></header>
+<div id="chapters"></div>
+<details><summary>画面说明与美术署名</summary>
+<p>封面为主题插画。下方图集截自 Wildhaven Web 版，使用测试存档设置物资、营地、时间和天气。切换画面只用于对照实机状态。</p>
+<p>角色 Kay Lousberg · 自然场景 Quaternius · 营地 Kenney（CC0）。狐狸模型 PixelMannen（CC0），绑定与动画 tomkranis，glTF 转换 @AsoboStudio 和 @scurest（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>），来自 <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/8f492390ddc7a2ae221a1369ef560589cf8c70fb/Models/Fox" target="_blank" rel="noopener noreferrer">Khronos Fox</a>，在游戏中缩放展示。</p></details>
+</section>
+</main>
+<dialog aria-label="实机图集"><div class="viewer">
+<div class="toolbar"><strong aria-live="polite"></strong><button id="zoom">放大</button><button id="close" aria-label="关闭图集">×</button></div>
+<div class="pan"><img alt=""></div>
+<div class="controls"><button id="prev" aria-label="上一张">←</button><span></span><button id="next" aria-label="下一张">→</button></div>
+</div></dialog>
+</body></html>

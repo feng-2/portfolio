@@ -1,0 +1,7 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "scripts": {
+    "sync:projects": "node scripts/sync-projects.mjs"
+  }
+}

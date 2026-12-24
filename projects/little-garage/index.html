@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme" content="light">
+<title>小小车库</title>
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/show.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="scene"></div>
+    <div class="cover">
+      <div class="intro">
+        <div class="brand">LITTLE GARAGE</div>
+        <h1>小小<span>车库</span></h1>
+        <p>我儿子特别喜欢各种汽车，<br>所以我为他做了这款 3D 汽车组装游戏。<br>4 岁的孩子也能跟着语音，拼出能跑的小车。</p>
+        <a href="#tour">探索玩法 <svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+      </div>
+      <div class="toy"><img src="assets/hero.webp" alt="蓝色车身、黄色双条纹的家用小汽车模型"></div>
+    </div>
+  </header>
+  <section id="tour" aria-label="游戏玩法">
+    <h2>车库之旅</h2>
+    <div id="steps" role="group" aria-label="选择玩法"></div>
+    <article>
+      <div id="picture"><img id="screen" alt=""></div>
+      <div class="story">
+        <div aria-live="polite">
+          <b id="counter"></b>
+          <h3></h3>
+          <p id="description"></p>
+        </div>
+        <div id="actions"></div>
+      </div>
+    </article>
+  </section>
+</main>
+</body>
+</html>

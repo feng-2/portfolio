@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="168" viewBox="0 0 44 168">
+  <defs>
+    <pattern id="flag" width="16" height="16" patternUnits="userSpaceOnUse" x="2" y="126">
+      <rect width="16" height="16" fill="#fff9eb"/>
+      <path fill="#183552" d="M0 0h8v8H0zm8 8h8v8H8z"/>
+    </pattern>
+  </defs>
+  <path fill="#183552" d="M0 0h30q14 0 14 14v122l-10 25q-3 7-10 7H0Z"/>
+  <path fill="#f79d1c" d="M0 3h30q11 0 11 11v121l-10 25q-2 5-7 5H0Z"/>
+  <path fill="#ffce39" d="M0 3h30q9 0 9 11v121l-10 23q-2 4-7 4H0Z"/>
+  <path fill="url(#flag)" d="M0 126h41v9l-6 15H0Z"/>
+  <path stroke="#fff4ab" stroke-width="3" fill="none" stroke-linecap="round" d="M2 7h25q8 0 8 8v12"/>
+</svg>

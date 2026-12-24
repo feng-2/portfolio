@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>项目展览馆 · 个人作品集</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/catalog.js"></script>
+  <script defer src="assets/shell.js"></script>
+</head>
+<body>
+  <main id="home">
+    <div class="bar">
+      <div class="wordmark">
+        <svg viewBox="0 0 13 10" aria-hidden="true"><path id="alien" d="M2 0h1v1H2zm8 0h1v1h-1zM3 1h1v1H3zm6 0h1v1H9zM2 3h2V2h5v1h2v1h1v1h1v3h-2V6h-1v2H3V6H2v2H0V5h1V4h1zM3 4v2h2V4zm5 0v2h2V4zM2 8h1v1H2zm8 0h1v1h-1zM3 9h2v1H3zm5 0h2v1H8z" fill-rule="evenodd"/></svg>
+        个人作品集
+      </div>
+      <label class="search">
+        <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input type="search" aria-label="搜索项目" placeholder="搜索项目" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+    </div>
+    <div class="intro">
+      <h1 tabindex="-1">项目展览馆</h1>
+      <p>我做的游戏、应用和开发工具，都在这里。</p>
+    </div>
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="项目分类"></div>
+      <div class="views" role="group" aria-label="展示方式">
+        <button aria-label="网格视图" title="网格视图" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button>
+        <button aria-label="列表视图" title="列表视图" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11"/></svg></button>
+      </div>
+    </div>
+    <nav id="gallery" aria-label="项目入口">
+      <a href="#little-garage" data-theme="light">小小车库</a>
+      <a href="#pink-cow" data-theme="light">粉红牛牛 · Pink Cow</a>
+      <a href="#spine-resource-preview">Spine Resource Preview — Your Spine assets. In motion.</a>
+      <a href="#wild-haven">Wildhaven · 荒野栖地</a>
+    </nav>
+    <div class="empty" hidden>没有找到匹配的项目<button>查看全部</button></div>
+    <footer class="contact">
+      <a href="mailto:cceevv@163.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>
+        <span>联系我</span> cceevv@163.com
+      </a>
+      <button id="back-top" aria-label="回到顶部">回到顶部<svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button>
+    </footer>
+  </main>
+  <a class="home" href="#" hidden>
+    <svg class="arrow" viewBox="0 0 9 9" aria-hidden="true"><path d="M4 0h1v2H4v1H3v1h6v1H3v1h1v1h1v2H4V8H3V7H2V6H1V5H0V4h1V3h1V2h1V1h1z"/></svg>
+    <svg class="back-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>
+    <span>个人作品集</span>
+    <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C9 18 1 13 1 7.5 1 1 9 0 12 6 15 0 23 1 23 7.5 23 13 15 18 12 21Z"/></svg>
+    <svg class="diamond" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 23 12 12 23 1 12Z"/></svg>
+    <svg class="compass" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m17 7-3 7-7 3 3-7zM10 10l4 4"/></svg>
+    <svg class="mascot" viewBox="0 0 13 10" aria-hidden="true"><use href="#alien"/></svg>
+  </a>
+  <div id="viewer"></div>
+</body>
+</html>
