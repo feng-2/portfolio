@@ -23,7 +23,12 @@ jobs:
         run: |
           node scripts/sync-projects.mjs
           mkdir _site
-          cp -R index.html assets projects _site/
+          cp index.html _site/
+          find assets projects -regextype posix-extended \
+            \( -name '.*' -o -name node_modules \) -prune -o \
+            -type f \( -regex 'projects/[^/]+/index\.html' -o \
+              -iregex '(projects/[^/]+/)?assets/.+\.(css|js|svg|png|jpe?g|webp|gif|avif|ico|woff2?|ttf|otf|mp4|webm|mp3|ogg|wav)' \) \
+            -exec cp --parents -t _site/ {} +
       - uses: actions/upload-pages-artifact@v5
 
   deploy:

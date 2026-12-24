@@ -61,6 +61,8 @@
 
 ## 发布到 GitHub Pages
 
-推送到 `main` 后，[发布工作流](https://github.com/feng-2/portfolio/actions/workflows/pages.yml) 会同步菜单，将 `index.html`、`assets/` 和 `projects/` 发布到[项目展览馆](https://feng-2.github.io/portfolio/)。菜单同步只影响发布副本，不会回写仓库。无需更新 `gh-pages` 分支。
+推送到 `main` 后，[发布工作流](https://github.com/feng-2/portfolio/actions/workflows/pages.yml) 会同步菜单，只将首页、各项目的 `index.html` 以及站点和项目 `assets/` 下的样式、脚本、图片、字体和音视频发布到[项目展览馆](https://feng-2.github.io/portfolio/)。菜单同步只影响发布副本，不会回写仓库。无需更新 `gh-pages` 分支。
+
+隐藏文件、`node_modules/`、文档、配置和源码映射不参与发布。接入其他资源路径或格式时，请先检查并更新工作流中的允许列表。
 
 需要重新发布时，在工作流页面点击 **Run workflow**，选择 `main`。
