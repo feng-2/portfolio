@@ -2,6 +2,10 @@
   "name": "portfolio",
   "private": true,
   "scripts": {
-    "sync:projects": "node scripts/sync-projects.mjs"
+    "sync:projects": "node scripts/sync-projects.mjs",
+    "compress:images": "node scripts/compress-images.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
   }
 }
